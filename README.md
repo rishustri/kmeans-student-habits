@@ -4,7 +4,7 @@
 This mini project uses the K-Means clustering algorithm to group students by their daily study and social media habits, using unsupervised machine learning.
 
 ## Dataset
-- **File:** `student_habits.csv`
+- **File:** `student_habits_1.csv`
 - **Records:** 120 students
 - **Type:** Synthetic dataset generated with NumPy (seeded, so it is reproducible)
 - **Columns:**
@@ -42,22 +42,23 @@ This mini project uses the K-Means clustering algorithm to group students by the
 
 ## Visualizations
 ### Elbow Method
-![Elbow Method](photos/elbow_method.png)
+![Elbow Method](elbow_method.png)
 
 ### K-Means Clusters
-![K-Means Clusters](photos/kmeans_clusters.png)
+![K-Means Clusters](kmeans_clusters.png)
 
 ## Repository Contents
 | File | Description |
 |---|---|
-| `kmeans_student_habits.ipynb` | Full implementation of the K-Means model |
-| `student_habits.csv` | Dataset used |
-| `photos/` | Saved plots |
+| `kmeans_student_habits_1.ipynb` | Full implementation of the K-Means model |
+| `student_habits_1.csv` | Dataset used |
+| `elbow_method.png` | Elbow method plot |
+| `kmeans_clusters.png` | Final cluster plot |
 
 ## How to Run
 1. Clone or download this repository.
 2. Install the libraries: `pip install pandas matplotlib scikit-learn jupyter`
-3. Open `kmeans_student_habits.ipynb` in Jupyter or Google Colab.
+3. Open `kmeans_student_habits_1.ipynb` in Jupyter or Google Colab.
 4. Keep the CSV in the same folder, then run all cells.
 
 ## Conclusion
